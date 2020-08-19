@@ -2,7 +2,7 @@
 * [A.2 Cahier des charges](https://github.com/hymedbsk/Java-GameCenter/wiki/1.-Cahier-des-charges)
 * [A.3 Diagramme UML](https://github.com/hymedbsk/Java-GameCenter/wiki/Uml)
 * [A.4 Présentation de l'Orienté-objet](https://github.com/hymedbsk/Java-GameCenter/wiki/OO)
-* [A.5 MVC](https://github.com/hymedbsk/Java-GameCenter/wiki/MVC)
+* [A.5 MVC](https://github.com/hymedbsk/Java-GameCenter/wiki/3.-Architecture-MVC)
 * [A.6 Les collections](https://github.com/hymedbsk/Java-GameCenter/wiki/collections)
 * [A.7 Interface utilisateur](https://github.com/hymedbsk/Java-GameCenter/wiki/interface)
 * [B.1 Encapsulation](https://github.com/hymedbsk/Java-GameCenter/wiki/encapsulation)
