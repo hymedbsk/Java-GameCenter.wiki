@@ -4,7 +4,7 @@
 * [A.4 Présentation de l'Orienté-objet](https://github.com/hymedbsk/Java-GameCenter/wiki/OO)
 * [A.5 MVC](https://github.com/hymedbsk/Java-GameCenter/wiki/3.-Architecture-MVC)
 * [A.6 Les collections](https://github.com/hymedbsk/Java-GameCenter/wiki/4.-Collection-utilisée)
-* [A.7 Interface utilisateur](https://github.com/hymedbsk/Java-GameCenter/wiki/interface)
+* [A.7 Interface utilisateur](https://github.com/hymedbsk/Java-GameCenter/wiki/2.-Interfaces-graphiques)
 * [B.1 Encapsulation](https://github.com/hymedbsk/Java-GameCenter/wiki/encapsulation)
 * [B.2 Test unitaires](https://github.com/hymedbsk/Java-GameCenter/wiki/unitaires)
 * [B.3 Git](https://github.com/hymedbsk/Java-GameCenter/wiki/git)
