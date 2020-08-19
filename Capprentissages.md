@@ -1,6 +1,6 @@
 # Conclusion
 
-## Conclusion personnelle
+## Conclusion sur l’apprentissage
 
 Je n'ai jamais réellement apprécié le Java mais son apprentissage m'a permis de me lancer dans d'autre langages avec une certaine facilité. 
 je vois également mon niveau augmenté, que ce soit dans ma manière de travailler, dans ma manière de réfléchir ou dans ma manière de développer je sens 
