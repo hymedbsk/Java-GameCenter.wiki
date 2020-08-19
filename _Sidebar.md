@@ -13,5 +13,5 @@
 * [C.2 Manuel d'installation](https://github.com/hymedbsk/Java-GameCenter/wiki/manuel)
 * [D.1 Conclusion sur le résultat obtenu](https://github.com/hymedbsk/Java-GameCenter/wiki/Cresultat)
 * [D.2 Conclusion sur les apprentissages](https://github.com/hymedbsk/Java-GameCenter/wiki/Capprentissages)
-* [D.3 Points forts et pistes d'amélioration](https://github.com/hymedbsk/Java-GameCenter/wiki/piste)
+* [D.3 Points forts et pistes d'amélioration](https://github.com/hymedbsk/Java-GameCenter/wiki/piste-damélioration)
 * [D.4 Bonus](https://github.com/hymedbsk/Java-GameCenter/wiki/bonus)
