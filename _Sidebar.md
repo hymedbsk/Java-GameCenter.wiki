@@ -9,7 +9,7 @@
 * [B.2 Test unitaires](https://github.com/hymedbsk/Java-GameCenter/wiki/unitaires)
 * [B.3 Git](https://github.com/hymedbsk/Java-GameCenter/wiki/git)
 * [B.4 Propreté du code](https://github.com/hymedbsk/Java-GameCenter/wiki/code)
-* [C.1 Java Doc](https://github.com/hymedbsk/Java-GameCenter/wiki/doc)
+* [C.1 Java Doc](https://github.com/hymedbsk/Java-GameCenter/wiki/Javadoc)
 * [C.2 Manuel d'installation](https://github.com/hymedbsk/Java-GameCenter/wiki/manuel)
 * [D.1 Conclusion sur le résultat obtenu](https://github.com/hymedbsk/Java-GameCenter/wiki/Cresultat)
 * [D.2 Conclusion sur les apprentissages](https://github.com/hymedbsk/Java-GameCenter/wiki/Capprentissages)
